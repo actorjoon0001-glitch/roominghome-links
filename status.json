@@ -1,0 +1,216 @@
+{
+  "brand": "루밍홈",
+  "updated": "2026-12-03T00:54:12",
+  "schedule": [
+    "10:30",
+    "18:30"
+  ],
+  "counts": {
+    "total": 22,
+    "done": 3,
+    "queued": 17,
+    "off": 2
+  },
+  "last_upload": null,
+  "last_run": null,
+  "products": [
+    {
+      "no": 1,
+      "name": "로렌드 진공 압축팩 + 펌프 세트",
+      "price": 13900,
+      "state": "off",
+      "video": "",
+      "date": "",
+      "note": "예전에 만든 영상이 있는지 확인 후 active 를 true 로"
+    },
+    {
+      "no": 2,
+      "name": "끌리온 문풍지 20m",
+      "price": 9600,
+      "state": "done",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 3,
+      "name": "뽁순이 3중 단열 뽁뽁이",
+      "price": 9880,
+      "state": "done",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 4,
+      "name": "한일 워셔블 탄소전기요",
+      "price": 28900,
+      "state": "done",
+      "video": "https://youtu.be/h1z2PQ8ay50",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 5,
+      "name": "무드등 듀얼 미니 가습기 1L",
+      "price": 14800,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 6,
+      "name": "필립스 보풀제거기 GC-026",
+      "price": 12900,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 7,
+      "name": "물먹는하마 옷장용 8개",
+      "price": 11960,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 8,
+      "name": "코멧 단열 암막커튼 2개입",
+      "price": 14990,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 9,
+      "name": "털빠짐없는 수면양말 4켤레",
+      "price": 8700,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 10,
+      "name": "곰발바닥 USB 발난로",
+      "price": 19800,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 11,
+      "name": "파쉬 보온물주머니 2L",
+      "price": 16700,
+      "state": "off",
+      "video": "",
+      "date": "",
+      "note": "쿠팡 링크가 subId 없는 예전 링크 → 새 링크로 바꾼 뒤 active 를 true 로"
+    },
+    {
+      "no": 12,
+      "name": "초극세사 블랭킷 담요",
+      "price": 9500,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 13,
+      "name": "벨크로 투명 방풍비닐",
+      "price": 9900,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 14,
+      "name": "여성 겨울 털슬리퍼",
+      "price": 17990,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 15,
+      "name": "충전식 손난로",
+      "price": 30800,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 16,
+      "name": "다와 미니 전기 온풍기",
+      "price": 16000,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 17,
+      "name": "접착식 단열벽지",
+      "price": 55450,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 18,
+      "name": "보튼 워셔블 온수매트 퀸",
+      "price": 109000,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 19,
+      "name": "극세사 차렵이불",
+      "price": 59800,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 20,
+      "name": "대웅 무선 전기주전자 1.8L",
+      "price": 8770,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 21,
+      "name": "드링보틀 텀블러 500ml",
+      "price": 11800,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    },
+    {
+      "no": 22,
+      "name": "곰도리 붙이는 핫팩 50개",
+      "price": 9780,
+      "state": "queued",
+      "video": "",
+      "date": "",
+      "note": ""
+    }
+  ]
+}
